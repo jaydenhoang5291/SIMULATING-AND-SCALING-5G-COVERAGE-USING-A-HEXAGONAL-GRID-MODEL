@@ -64,12 +64,4 @@ For each UE at every simulation step, the following metrics are logged:
 - UE speed
 - Handover events
 - Connection status
-- Outage streak length
 
----
-
-## ▶️ How to Run
-
-### 1️⃣ Requirements
-```bash
-Python >= 3.9
